@@ -1,4 +1,7 @@
-# htmlcssjs
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="HTML/CSS/JS: Beginner HTML, CSS and JavaScript projects." src=".github/readme/hero-light.svg">
+</picture>
 
 Small projects from learning HTML, CSS and JavaScript.
 
